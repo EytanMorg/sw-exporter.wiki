@@ -1,4 +1,4 @@
-Welcome to the sw-exporter wiki!
+Welcome to the Summoners War Exporter wiki!
 # Index
 1. [Limitations [READ THIS FIRST]](https://github.com/EytanMorg/sw-exporter/wiki/1.-Limitations-%5BREAD-THIS-FIRST%5D)
 2. [Supported devices](https://github.com/EytanMorg/sw-exporter/wiki/2.-Supported-devices)
