@@ -1,6 +1,7 @@
 Welcome to the Summoners War Exporter wiki!
+Below is a linkable version of the Help section that comes with the application
 
-1. [Limitations [READ THIS FIRST]](https://github.com/EytanMorg/sw-exporter/wiki/1.-Limitations-%5BREAD-THIS-FIRST%5D)
+1. [Limitations of SWEX [READ THIS FIRST]](https://github.com/EytanMorg/sw-exporter/wiki/1.-Limitations-%5BREAD-THIS-FIRST%5D)
 2. [Supported devices](https://github.com/EytanMorg/sw-exporter/wiki/2.-Supported-devices)
 3. [Obtaining the HTTPS certificate](https://github.com/EytanMorg/sw-exporter/wiki/3.-Obtaining-the-HTTPS-certificate)
 4. [Setup](https://github.com/EytanMorg/sw-exporter/wiki/4.-Setup)
