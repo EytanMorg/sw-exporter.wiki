@@ -1,0 +1,1 @@
+## This Wiki will function as the setup guide for the Summoner's War Exporter (SWEX) as found within the tool
