@@ -18,3 +18,4 @@ Welcome to the Summoners War Exporter wiki!
 5. [Troubleshooting](https://github.com/EytanMorg/sw-exporter/wiki/5.-Troubleshooting)
 6. [Common issues in setting up SWEX](https://github.com/EytanMorg/sw-exporter/wiki/6.-Common-issues-in-setting-up-SWEX)
 7. [Errors by OS](https://github.com/EytanMorg/sw-exporter/wiki/7.-Errors-by-OS)
+8. [FAQ](https://github.com/EytanMorg/sw-exporter/wiki/8.-FAQ)
