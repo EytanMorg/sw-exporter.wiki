@@ -1,4 +1,5 @@
 Welcome to the Summoners War Exporter wiki!
+
 Below is a linkable version of the Help section that comes with the application
 
 1. [Limitations of SWEX [READ THIS FIRST]](https://github.com/EytanMorg/sw-exporter/wiki/1.-Limitations-%5BREAD-THIS-FIRST%5D)
