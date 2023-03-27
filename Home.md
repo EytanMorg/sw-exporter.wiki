@@ -1,6 +1,6 @@
 Welcome to the Summoners War Exporter wiki!
 
-Below is a linkable version of the Help section that comes with the application
+Below and on the right are linkable versions of the Help section that comes with the application
 
 # Limitations [READ THIS FIRST]
 
