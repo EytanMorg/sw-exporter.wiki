@@ -2,7 +2,7 @@ Welcome to the Summoners War Exporter wiki!
 
 On the right are linkable versions of the Help section that comes with the application
 
-This guide assumes Summoners War: Sky Arena has already been installed on the device you wish to setup with SWEX
+This guide assumes Summoners War: Sky Arena has already been installed (with the game's files) on the device you wish to setup with SWEX
 
 # Limitations [READ THIS FIRST]
 
