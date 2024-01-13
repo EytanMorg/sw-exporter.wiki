@@ -5,7 +5,7 @@ While this app has a 31 day trial, afterwards you would have to pay. Do with tha
 
 ## Steps
 * Install the experimental release [SWEX 0.0.56](https://xzandro.fra1.cdn.digitaloceanspaces.com/swex/Summoners%20War%20Exporter-Setup-0.0.56-win.exe) and [proxifier](https://www.proxifier.com/download/)
-** You might have to start them as an Administrator
+ * You might have to start them as an Administrator
 In Proxifier you now need to configure it to proxy Summoners War requests to SWEX, luckily this is quite easily done via the prebuilt profile provided by @Naga
 Proxifier -> File -> Import Profile -> [Select this profile](https://xzandro.fra1.cdn.digitaloceanspaces.com/swex/SWEXSteam.ppx)
 This profile will work automatically if your SWEX is running on the default 8080 port
