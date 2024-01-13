@@ -1,4 +1,5 @@
-### Technical knowledge required before attempting this
+# Technical knowledge required before attempting this
+### Special thanks to Xzandro, Naga, "DOT", gaaasstly and Sprockette
 
 The main reason that this is not ideal is because it does require a paid additional app called [proxifier](https://www.proxifier.com/download/). 
 While this app has a 31 day trial, afterwards you would have to pay. Do with that what you will. I will now explain to you what is needed exactly. Keep in mind, that Xandro/SWEX/SWOP are not affiliated with Proxifier in any shape or form.
@@ -15,6 +16,6 @@ While this app has a 31 day trial, afterwards you would have to pay. Do with tha
 * After you installed the cert you are pretty much ready do go so leave Proxifier and SWEX running and start the Steam version of Summoners War.
 * Most of these steps, you only need to do once. Your usual progress is: start Proxifier, start SWEX and done.
 
-As you can see it is a bit elaborate, although most of these steps are one time only. Ideally, we do not need Proxifier at all, but the normal Windows Proxy does not forward Summoners War requests sadly and I did not find a free alternative to Proxifier that works.
+As you can see it is a bit elaborate, although most of these steps are one time only. Ideally, we do not need Proxifier at all, but the normal Windows Proxy does not forward Summoners War requests sadly and we did not find a free alternative to Proxifier that works.
 
 Maybe it can be figured out how to replace Proxifier eventually or integrate something into SWEX directly. Until then, this should give you a way to get your stuff via Steam and without any Emulators.
